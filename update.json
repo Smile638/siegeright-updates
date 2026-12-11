@@ -1,8 +1,8 @@
 {
-    "build":  5,
+    "build":  6,
     "download_url":  "https://github.com/Smile638/siegeright-updates/releases/download/build-5/SiegeRight-build-5.zip",
-    "patch_url":  "",
-    "sha256":  "",
+    "patch_url":  "https://github.com/Smile638/siegeright-updates/releases/download/build-6/patch-6.pck",
+    "sha256":  "56f9385cb46d4512bb93567ddaf5c415e47059ca78bcae851d78d19eeb6fb99c",
     "min_base_build":  5,
-    "notes":  "First release: campaign, 6 units, upgrades, Steam lobbies"
+    "notes":  "Base attachments (Turret, Mortar, Crossbow) and the Orbital Strike"
 }
