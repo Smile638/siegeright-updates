@@ -13,7 +13,17 @@ https://raw.githubusercontent.com/Smile638/siegeright-updates/main/balance.json
 
 You can change: `base_hp`, `start_money`, `income`, `max_money`, shop prices in
 `unlock_cost`, and any unit's `cost`, `hp`, `dmg`, `range`, `speed`, `rate`,
-`cooldown` (and the Mage's `heal`, `heal_radius`). Anything else is ignored.
+`cooldown`. Unit-specific numbers:
+
+- `halberd` (Pointy Pete): `charge_speed` (run speed when spawned) and
+  `charge_mult` (first hit = dmg x this).
+- `mage` (Desk Jockey): `heal`, `heal_radius`, `debuff_time` (seconds an enemy stays
+  hacked), `debuff_dmg`, `debuff_speed` and `debuff_taken` (a hacked enemy deals
+  dmg x debuff_dmg, moves at speed x debuff_speed and takes damage x debuff_taken).
+
+The keys use the units' code names: `pawn` = Pummel Pete, `tank` = Mr. Fridge,
+`ranged` = Pebble Pete, `damage` = Sir Swingsalot, `halberd` = Pointy Pete,
+`mage` = Desk Jockey. Anything else is ignored.
 A mistake in a value is ignored too, rather than breaking the game.
 
 ## Ship a new build (code changes, new units)
