@@ -32,14 +32,3 @@ tells you and gives you a **Download** button.
 
 Both players need the same version of the game. If one of you just updated, the
 other should restart their game too.
-
-## The units
-
-| Unit | What it does |
-|---|---|
-| Pummel Pete | Cheap and quick to send. Punches. |
-| Mr. Fridge | A very large guy. Never attacks, just blocks. |
-| Pebble Pete | Throws rocks from far away. Fragile. |
-| Sir Swingsalot | Hits very hard up close. |
-| Pointy Pete | Charges in for a huge first hit, then stabs from range. |
-| Desk Jockey | Hacks enemies to weaken them and heals his teammates. Very frail. |
