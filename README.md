@@ -1,40 +1,45 @@
-# SiegeRight online updates
+# SiegeRight
 
-The game downloads `balance.json` from this repository every time it starts:
-https://raw.githubusercontent.com/Smile638/siegeright-updates/main/balance.json
+A simple lane battle game. Send your units down the lane, smash the enemy base,
+and protect your own. Play a 10-level campaign, fight a bot, or battle a friend online.
 
-## Change a unit's stats (no reinstall)
+## Download
 
-1. Edit `balance.json` (on github.com, click the file, then the pencil icon).
-2. Change the numbers you want, for example `"range": 219.0` for Ranged.
-3. Raise `"version"` by 1 (shown in the corner of the game's menu as "Balance vN").
-4. Save (commit). Players get it the next time they start the game.
-   GitHub can take up to about 5 minutes to serve the new file.
+**[Download the latest version](https://github.com/Smile638/siegeright-updates/releases/latest)**
+(open the latest release and download the `SiegeRight-build-....zip` file under "Assets").
 
-You can change: `base_hp`, `start_money`, `income`, `max_money`, shop prices in
-`unlock_cost`, and any unit's `cost`, `hp`, `dmg`, `range`, `speed`, `rate`,
-`cooldown`. Unit-specific numbers:
+## Install
 
-- `halberd` (Pointy Pete): `charge_speed` (run speed when spawned) and
-  `charge_mult` (first hit = dmg x this).
-- `mage` (Desk Jockey): `heal`, `heal_radius`, `debuff_time` (seconds an enemy stays
-  hacked), `debuff_dmg`, `debuff_speed` and `debuff_taken` (a hacked enemy deals
-  dmg x debuff_dmg, moves at speed x debuff_speed and takes damage x debuff_taken).
+1. Unzip the file anywhere you like (for example your Desktop).
+2. Open **SiegeRight.exe**.
+3. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
+   This appears because the game isn't signed yet.
 
-The keys use the units' code names: `pawn` = Pummel Pete, `tank` = Mr. Fridge,
-`ranged` = Pebble Pete, `damage` = Sir Swingsalot, `halberd` = Pointy Pete,
-`mage` = Desk Jockey. Anything else is ignored.
-A mistake in a value is ignored too, rather than breaking the game.
+Requirements: Windows 10 or 11 (64-bit). Steam must be running for online play.
 
-## Ship a new build (code changes, new units)
+## Updates
 
-Run `tools/publish_update.ps1` from the game's project folder:
+The game updates itself. When a new version is out it downloads it at startup and
+shows a **Restart** button. If a bigger update ever needs a fresh download, the game
+tells you and gives you a **Download** button.
 
-- `tools/publish_update.ps1 -Notes "what changed"` makes a small patch. PC players
-  download it automatically and get it after restarting the game.
-- `tools/publish_update.ps1 -Full -Notes "what changed"` makes a complete new
-  download, for when a patch isn't enough. Older copies show a Download button.
+## Playing with friends
 
-The script uploads the build as a release here and updates `update.json`, which
-the game checks at startup. Once the game is on Steam, Steam installs new builds
-automatically.
+- **Play with a Friend (Steam):** opens a lobby and lets you invite a Steam friend.
+- **Quick Match (Steam):** finds another player who is searching too.
+- **Same Wi-Fi:** one player presses **Host on Wi-Fi**, the other types the host's IP
+  address and presses **Join by IP**.
+
+Both players need the same version of the game. If one of you just updated, the
+other should restart their game too.
+
+## The units
+
+| Unit | What it does |
+|---|---|
+| Pummel Pete | Cheap and quick to send. Punches. |
+| Mr. Fridge | A very large guy. Never attacks, just blocks. |
+| Pebble Pete | Throws rocks from far away. Fragile. |
+| Sir Swingsalot | Hits very hard up close. |
+| Pointy Pete | Charges in for a huge first hit, then stabs from range. |
+| Desk Jockey | Hacks enemies to weaken them and heals his teammates. Very frail. |
